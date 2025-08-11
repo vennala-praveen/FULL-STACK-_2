@@ -1,0 +1,19 @@
+const express = require('express');
+const app = express();
+const cors = require('cors');
+
+app.use(express.json());
+app.use(cors());
+
+const db = require('./models')
+
+
+// Routers
+const postRouter = require('./routes/posts');
+app.use("/posts", postRouter);
+
+db.sequelize.sync().then(() => {
+    app.listen(5002, () => {
+    console.log("server started at port no 5002");
+    });
+});

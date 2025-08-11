@@ -1,0 +1,33 @@
+import React from "react";
+import { BrowserRouter as Router, Routes, Route, Link } from 'react-router';
+import './App.css';
+import Home from "./pages/Home";
+import CreatePost from "./pages/CreatePost";
+import Post from "./pages/Post";
+
+
+
+function App() {
+
+  return (
+    <div className='App'>
+    {/* <h2> OJAS </h2> */}
+  <Router>
+    <div className="navbar">
+      <Link to="/"> Home Page</Link>
+      <Link to="/createpost"> Create A Post</Link>
+    </div>
+
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/createpost" element={<CreatePost />} />
+      <Route path="/post/:id" element={<Post />} />      
+    </Routes>
+
+  </Router>
+    
+    </div>
+  );
+}
+
+export default App;
