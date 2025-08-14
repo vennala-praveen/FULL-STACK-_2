@@ -1,54 +1,3 @@
-/* .App {
-  width: 100vw;
-  height: auto;
-  display: flex;
-  padding-top: 40px;
-  text-align: center;
-  flex-direction: column;
-}
-
-body{
-  margin: 0;
-  padding: 0;
-}
-
-.post{
-  width: 400px;
-  height: 300px;
-  border-radius: 10px;
-  display: flex;
-  flex-direction: column;
-  margin-top: 50px;
-  border: 1px solid lightblue;
-  font-family: 'Times New Roman', Times, serif;
-  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
-}
-
-.post:hover{
-  cursor: pointer;
-  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-}
-
-.post .title{
-  flex: 60%;
-  display: grid;
-  place-content: center;
-}
-
-.post .footer{
-  flex: 10%;
-  border-top: 1px solid lightblue;
-  display: flex;
-  align-items: center;
-  padding-left: 20px;
-  background-color: rgb(232, 232, 95);
-  color: white;
-  border-bottom-left-radius: 10px;
-  border-bottom-right-radius: 10px;
-} */
-
-
-
 .App {
   width: 100vw;
   height: auto;
@@ -257,4 +206,34 @@ button {
 
 #individual .body {
   font-size: 25px;
+}
+
+
+/* LOGIN */
+
+.loginContainer {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  padding-top: 100px;
+}
+
+.loginContainer input,
+button {
+  width: 200px;
+  height: 50px;
+  border-radius: 8px;
+  border: none;
+  margin: 10px;
+}
+
+.loginContainer button {
+  background-color: rgb(74, 84, 94);
+  color: white;
+}
+
+.loginContainer input {
+  border: 2px solid rgb(74, 84, 94);
 }

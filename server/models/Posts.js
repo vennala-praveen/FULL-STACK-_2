@@ -1,5 +1,5 @@
 module.exports = (sequelize, DataTypes) => {
-    const posts = sequelize.define("Posts", {
+    const Posts = sequelize.define("Posts", {
         title:{
             type: DataTypes.STRING,
             allowNull: false,
@@ -14,13 +14,18 @@ module.exports = (sequelize, DataTypes) => {
             type: DataTypes.STRING,
             allowNull: false,
         },
+
+        // UserId:{
+        //     type: DataTypes.INTEGER,
+        //     allowNull: false,
+        // }
     });
 
-    posts.associate = (models) => {
-        posts.hasMany(models.Comments, {
+    Posts.associate = (models) => {
+        Posts.hasMany(models.Comments, {
             onDelete: "cascade",
         });
     };
 
-    return posts;
+    return Posts;
 };

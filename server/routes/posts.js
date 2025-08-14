@@ -5,6 +5,9 @@ const {Posts} = require('../models');
 router.get('/', async (req, res) => {
     const listOfPosts = await Posts.findAll();
     res.json(listOfPosts);
+
+    // const posts = await Posts.findAll();
+    // res.json(posts);
 });
 
 router.get("/byId/:id", async (req,res) => {
