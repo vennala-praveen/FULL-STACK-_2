@@ -4,7 +4,7 @@ const {Posts} = require('../models');
 
 router.get('/', async (req, res) => {
     const listOfPosts = await Posts.findAll();
-  res.json(listOfPosts);
+    res.json(listOfPosts);
 });
 
 router.get("/byId/:id", async (req,res) => {
@@ -24,11 +24,6 @@ router.post("/", async (req,res) => {
 });
 
  
-
-
-
-
-
 
 module.exports = router;
 
